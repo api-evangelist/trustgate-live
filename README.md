@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Trustgate is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://trustgate.live
+Trustgate provides a fraud‑prevention API that scores IP addresses, email addresses, phone numbers, domains and browser devices. It detects proxies, VPNs, Tor nodes, datacenter IPs, disposable emails, invalid phones, malicious domains and bots. Each check returns a 0‑100 fraud score with evidence. Plans range from a free tier with limited credits to paid plans offering thousands of daily checks. The service is API‑first, with REST endpoints and SDKs for multiple languages.
+
+**Areas:** Company · Fraud Prevention · API · Scoring · Security
+
+## Trustgate on APIs.io
+
+Everything profiled for Trustgate is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trustgate-live/](https://apis.io/providers/trustgate-live/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [Trustgate Bulk jobs API](https://apis.io/apis/trustgate-live/trustgate-live-bulk-jobs-api/) — Async bulk checking of lists and files.
+- [Trustgate Checks API](https://apis.io/apis/trustgate-live/trustgate-live-checks-api/) — IP / proxy, email, phone and domain scoring, plus the single-item check with full details.
+- [Trustgate Devices API](https://apis.io/apis/trustgate-live/trustgate-live-devices-api/) — Browser device intelligence: verify a collected token, read devices.
+- [Trustgate Feedback API](https://apis.io/apis/trustgate-live/trustgate-live-feedback-api/) — Your fraud / legit labels on past checks.
+- [Trustgate Links API](https://apis.io/apis/trustgate-live/trustgate-live-links-api/) — The org-scoped graph of records that showed up together.
+- [Trustgate Rules and lists API](https://apis.io/apis/trustgate-live/trustgate-live-rules-and-lists-api/) — Custom scoring rules, allow / block lists and per-key risk-tier thresholds.
+- [Trustgate Tuning API](https://apis.io/apis/trustgate-live/trustgate-live-tuning-api/) — Per-org learning from your own feedback.
+- [Trustgate Watchlist API](https://apis.io/apis/trustgate-live/trustgate-live-watchlist-api/) — Scheduled re-checks of hot records with change alerts.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Trustgate Agentic Access](https://apis.io/agentic-access/trustgate-live/trustgate-live-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [DeviceVerifyResponse](https://apis.io/schemas/trustgate-live/trustgate-live-device-verify-response/)
+- [DomainCheck](https://apis.io/schemas/trustgate-live/trustgate-live-domain-check/)
+- [EmailCheck](https://apis.io/schemas/trustgate-live/trustgate-live-email-check/)
+- [IpCheck](https://apis.io/schemas/trustgate-live/trustgate-live-ip-check/)
+- [PhoneCheck](https://apis.io/schemas/trustgate-live/trustgate-live-phone-check/)
+- [WatchDetailResponse](https://apis.io/schemas/trustgate-live/trustgate-live-watch-detail-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trustgate Live Context](https://apis.io/jsonld/trustgate-live/trustgate-live-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Trustgate API Rules](https://apis.io/rules/trustgate-live/trustgate-live-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Trustgate Authentication](https://apis.io/security/trustgate-live/trustgate-live-authentication/)
+- [Trustgate Domain Security](https://apis.io/security/trustgate-live/trustgate-live-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Trustgate Plans Pricing](https://apis.io/plans/trustgate-live/trustgate-live-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://trustgate.live)
+- [Documentation](https://trustgate.live/docs)
+- [Getting started](https://trustgate.live/proxy-vpn-detection-api)
+- [Pricing](https://trustgate.live/pricing)
+- [Sign up](https://trustgate.live/app/register)
+- [Support](https://trustgate.live/help)
+- [Changelog](https://trustgate.live/changelog)
+- [Security](https://trustgate.live/security)
+- [Terms of service](https://trustgate.live/terms)
+- [Privacy policy](https://trustgate.live/privacy)
+
+## API Evangelist rating
+
+**Kin Score 61.5** — strong · rubric 0.30.0 · scored 2026-12-12
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 67.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 51.7 |
+| Access clarity | 59.1 |
+
+**Agent readiness 39.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trustgate-live/](https://apis.io/providers/trustgate-live/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Trustgate: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trustgate-live/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
