@@ -64,15 +64,15 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Trustgate provides a fraud‑prevention API that scores IP addresses, email addresses, phone numbers, domains and browser devices. It detects proxies, VPNs, Tor nodes, datacenter IPs, disposable emails, invalid phones, malicious domains and bots. Each check returns a 0‑100 fraud score with evidence. Plans range from a free tier with limited credits to paid plans offering thousands of daily checks. The service is API‑first, with REST endpoints and SDKs for multiple languages.
+Trustgate offers a fraud‑prevention API that evaluates IP addresses, email addresses, phone numbers, domains and browser devices for risk. It detects proxies, VPNs, Tor nodes, datacenter IPs, disposable emails, invalid phone numbers, malicious domains and automated bots, returning a 0‑100 fraud score with detailed evidence and a risk tier. Plans include a free tier with limited credits and paid options that provide up to hundreds of thousands of checks per month. The service is API‑first, providing REST endpoints and SDKs for several programming languages, and includes bulk job processing, custom rule lists, and feedback‑driven tuning.
 
-**Areas:** Company · Fraud Prevention · API · Scoring · Security
+**Areas:** Fraud Prevention · Scoring · Security · Fraud Detection · API · Email Verification · Phone Validation · IP Reputation · Lead Validation · Device Intelligence
 
 ## Trustgate on APIs.io
 
 Everything profiled for Trustgate is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trustgate-live/](https://apis.io/providers/trustgate-live/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (10)
 
 - [Trustgate Bulk jobs API](https://apis.io/apis/trustgate-live/trustgate-live-bulk-jobs-api/) — Async bulk checking of lists and files.
 - [Trustgate Checks API](https://apis.io/apis/trustgate-live/trustgate-live-checks-api/) — IP / proxy, email, phone and domain scoring, plus the single-item check with full details.
@@ -82,6 +82,8 @@ Everything profiled for Trustgate is published on APIs.io rather than in this re
 - [Trustgate Rules and lists API](https://apis.io/apis/trustgate-live/trustgate-live-rules-and-lists-api/) — Custom scoring rules, allow / block lists and per-key risk-tier thresholds.
 - [Trustgate Tuning API](https://apis.io/apis/trustgate-live/trustgate-live-tuning-api/) — Per-org learning from your own feedback.
 - [Trustgate Watchlist API](https://apis.io/apis/trustgate-live/trustgate-live-watchlist-api/) — Scheduled re-checks of hot records with change alerts.
+- [Trustgate Organisation API](https://apis.io/apis/trustgate-live/trustgate-live-organisation-api/) — Team settings: the organisation, members, invitations and API keys.
+- [Trustgate Webhooks API](https://apis.io/apis/trustgate-live/trustgate-live-webhooks-api/) — Signed outbound event deliveries (Pro / Business): endpoints, secrets, test sends and the delivery log.
 
 ### Published properties
 
@@ -93,15 +95,34 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Trustgate Agentic Access](https://apis.io/agentic-access/trustgate-live/trustgate-live-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (25)
 
 The data models the API reads and writes.
 
 - [DeviceVerifyResponse](https://apis.io/schemas/trustgate-live/trustgate-live-device-verify-response/)
 - [DomainCheck](https://apis.io/schemas/trustgate-live/trustgate-live-domain-check/)
 - [EmailCheck](https://apis.io/schemas/trustgate-live/trustgate-live-email-check/)
+- [FeedbackCreated](https://apis.io/schemas/trustgate-live/trustgate-live-feedback-created/)
+- [FeedbackList](https://apis.io/schemas/trustgate-live/trustgate-live-feedback-list/)
+- [FeedbackRequest](https://apis.io/schemas/trustgate-live/trustgate-live-feedback-request/)
 - [IpCheck](https://apis.io/schemas/trustgate-live/trustgate-live-ip-check/)
+- [JobCreateRequest](https://apis.io/schemas/trustgate-live/trustgate-live-job-create-request/)
+- [JobResponse](https://apis.io/schemas/trustgate-live/trustgate-live-job-response/)
+- [JobResultsResponse](https://apis.io/schemas/trustgate-live/trustgate-live-job-results-response/)
+- [JobsListResponse](https://apis.io/schemas/trustgate-live/trustgate-live-jobs-list-response/)
+- [LinksResponse](https://apis.io/schemas/trustgate-live/trustgate-live-links-response/)
+- [ListCreateResponse](https://apis.io/schemas/trustgate-live/trustgate-live-list-create-response/)
+- [ListDetailResponse](https://apis.io/schemas/trustgate-live/trustgate-live-list-detail-response/)
+- [ListsResponse](https://apis.io/schemas/trustgate-live/trustgate-live-lists-response/)
 - [PhoneCheck](https://apis.io/schemas/trustgate-live/trustgate-live-phone-check/)
+- [RuleCreateRequest](https://apis.io/schemas/trustgate-live/trustgate-live-rule-create-request/)
+- [RuleListResponse](https://apis.io/schemas/trustgate-live/trustgate-live-rule-list-response/)
+- [RuleResponse](https://apis.io/schemas/trustgate-live/trustgate-live-rule-response/)
+- [Success](https://apis.io/schemas/trustgate-live/trustgate-live-success/)
+- [TuningPatchRequest](https://apis.io/schemas/trustgate-live/trustgate-live-tuning-patch-request/)
+- [TuningPatchedResponse](https://apis.io/schemas/trustgate-live/trustgate-live-tuning-patched-response/)
+- [TuningState](https://apis.io/schemas/trustgate-live/trustgate-live-tuning-state/)
+- [UrlCheck](https://apis.io/schemas/trustgate-live/trustgate-live-url-check/)
 - [WatchDetailResponse](https://apis.io/schemas/trustgate-live/trustgate-live-watch-detail-response/)
 
 #### JSON-LD (1)
@@ -116,12 +137,13 @@ Spectral rulesets for the provider's contracts.
 
 - [Trustgate API Rules](https://apis.io/rules/trustgate-live/trustgate-live-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Trustgate Authentication](https://apis.io/security/trustgate-live/trustgate-live-authentication/)
 - [Trustgate Domain Security](https://apis.io/security/trustgate-live/trustgate-live-domain-security/)
+- [Trustgate Vulnerability Disclosure](https://apis.io/security/trustgate-live/trustgate-live-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -146,32 +168,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 61.5** — strong · rubric 0.30.0 · scored 2026-12-12
+**Kin Score 56.2** — strong · rubric 0.30.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
 | Discoverability | 83.9 |
-| Contract quality | 67.9 |
-| Contract governance | 79.1 |
+| Contract quality | 75.0 |
+| Contract governance | 22.0 |
 | Operational transparency | 23.8 |
-| Developer ergonomics | 51.7 |
-| Access clarity | 59.1 |
+| Developer ergonomics | 47.0 |
+| Access clarity | 61.7 |
 
-**Agent readiness 39.2** — agent-native
+**Agent readiness 33.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | verified |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -188,7 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trustgate-live/](https://apis.io/providers/trustgate-live/).
 
